@@ -1,0 +1,10 @@
+tactical_priority,risk_tolerance,opposition_style,def,mid,width,transition,rolefit
+control,low,pressing,0.25,0.26,0.14,0.22,0.13
+control,medium,low-block,0.22,0.28,0.16,0.2,0.14
+control,high,transition,0.2,0.26,0.18,0.21,0.15
+balance,low,pressing,0.24,0.22,0.16,0.22,0.16
+balance,medium,low-block,0.22,0.22,0.18,0.2,0.18
+balance,high,transition,0.2,0.2,0.2,0.2,0.2
+direct,low,pressing,0.2,0.2,0.22,0.2,0.18
+direct,medium,low-block,0.18,0.2,0.24,0.18,0.2
+direct,high,transition,0.17,0.18,0.26,0.2,0.19

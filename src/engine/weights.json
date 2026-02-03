@@ -1,0 +1,52 @@
+{
+  "version": "2024.09",
+  "baseWeights": {
+    "Defensive Stability": 0.22,
+    "Midfield Control": 0.22,
+    "Width & Progression": 0.18,
+    "Transition Security": 0.2,
+    "Role Fit & Depth": 0.18
+  },
+  "tacticalPriority": {
+    "control": {
+      "Midfield Control": 0.12,
+      "Transition Security": 0.05,
+      "Width & Progression": -0.04
+    },
+    "balance": {},
+    "direct": {
+      "Width & Progression": 0.1,
+      "Defensive Stability": -0.05,
+      "Midfield Control": -0.03
+    }
+  },
+  "riskTolerance": {
+    "low": {
+      "Defensive Stability": 0.08,
+      "Transition Security": 0.08,
+      "Width & Progression": -0.05
+    },
+    "medium": {},
+    "high": {
+      "Width & Progression": 0.07,
+      "Midfield Control": -0.04,
+      "Defensive Stability": -0.04
+    }
+  },
+  "oppositionStyle": {
+    "pressing": {
+      "Transition Security": 0.1,
+      "Defensive Stability": 0.05,
+      "Width & Progression": -0.04
+    },
+    "low-block": {
+      "Width & Progression": 0.08,
+      "Midfield Control": 0.04
+    },
+    "transition": {
+      "Defensive Stability": 0.05,
+      "Transition Security": 0.08,
+      "Midfield Control": -0.03
+    }
+  }
+}

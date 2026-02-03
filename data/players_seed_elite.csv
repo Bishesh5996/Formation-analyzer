@@ -1,0 +1,76 @@
+id,name,primaryRole,secondaryRoles,availability,stamina,versatility,squadId,squadName,club
+bar-01,Joan García,GK,,true,86,2,squad-barcelona,Barcelona,FC Barcelona
+bar-02,Wojciech Szczęsny,GK,,true,78,2,squad-barcelona,Barcelona,FC Barcelona
+bar-03,Iñaki Peña,GK,,true,84,2,squad-barcelona,Barcelona,FC Barcelona
+bar-04,Pau Cubarsí,CB,,true,89,3,squad-barcelona,Barcelona,FC Barcelona
+bar-05,Eric García,CB,DM,true,84,4,squad-barcelona,Barcelona,FC Barcelona
+bar-06,Ronald Araújo,CB,,true,86,3,squad-barcelona,Barcelona,FC Barcelona
+bar-07,Andreas Christensen,CB,DM,true,83,3,squad-barcelona,Barcelona,FC Barcelona
+bar-08,Alejandro Balde,LB,WB,true,88,4,squad-barcelona,Barcelona,FC Barcelona
+bar-09,Gerard Martín,LB,WB,true,83,3,squad-barcelona,Barcelona,FC Barcelona
+bar-10,Jules Koundé,RB,CB,true,86,4,squad-barcelona,Barcelona,FC Barcelona
+bar-11,João Cancelo,RB,LB,true,84,5,squad-barcelona,Barcelona,FC Barcelona
+bar-12,Marc Casadó,DM,CM,true,84,4,squad-barcelona,Barcelona,FC Barcelona
+bar-13,Marc Bernal,DM,CM,true,88,3,squad-barcelona,Barcelona,FC Barcelona
+bar-14,Pedri,CM,AM,true,85,4,squad-barcelona,Barcelona,FC Barcelona
+bar-15,Frenkie de Jong,CM,DM,true,84,4,squad-barcelona,Barcelona,FC Barcelona
+bar-16,Gavi,CM,AM,true,86,4,squad-barcelona,Barcelona,FC Barcelona
+bar-17,Fermín López,AM,CM,true,85,4,squad-barcelona,Barcelona,FC Barcelona
+bar-18,Dani Olmo,AM,LW,true,82,4,squad-barcelona,Barcelona,FC Barcelona
+bar-19,Raphinha,RW,LW,true,85,3,squad-barcelona,Barcelona,FC Barcelona
+bar-20,Marcus Rashford,LW,ST,true,83,4,squad-barcelona,Barcelona,FC Barcelona
+bar-21,Lamine Yamal,RW,LW,true,88,4,squad-barcelona,Barcelona,FC Barcelona
+bar-22,Robert Lewandowski,ST,,true,79,2,squad-barcelona,Barcelona,FC Barcelona
+bar-23,Ferran Torres,ST,RW;LW,true,82,4,squad-barcelona,Barcelona,FC Barcelona
+
+mci-01,Gianluigi Donnarumma,GK,,true,86,2,squad-mancity,Manchester City,Manchester City
+mci-02,James Trafford,GK,,true,85,2,squad-mancity,Manchester City,Manchester City
+mci-03,Stefan Ortega,GK,,true,78,2,squad-mancity,Manchester City,Manchester City
+mci-04,Marcus Bettinelli,GK,,true,76,2,squad-mancity,Manchester City,Manchester City
+mci-05,Joško Gvardiol,CB,LB,true,86,4,squad-mancity,Manchester City,Manchester City
+mci-06,Rúben Dias,CB,,true,83,3,squad-mancity,Manchester City,Manchester City
+mci-07,Abdukodir Khusanov,CB,,true,88,3,squad-mancity,Manchester City,Manchester City
+mci-08,John Stones,CB,DM,true,80,4,squad-mancity,Manchester City,Manchester City
+mci-09,Rayan Aït-Nouri,LB,WB,true,86,4,squad-mancity,Manchester City,Manchester City
+mci-10,Nico O'Reilly,LB,CM,true,85,4,squad-mancity,Manchester City,Manchester City
+mci-11,Rico Lewis,RB,DM,true,86,5,squad-mancity,Manchester City,Manchester City
+mci-12,Matheus Nunes,CM,RW,true,84,4,squad-mancity,Manchester City,Manchester City
+mci-13,Rodri,DM,CM,true,82,3,squad-mancity,Manchester City,Manchester City
+mci-14,Nico González,DM,CM,true,85,3,squad-mancity,Manchester City,Manchester City
+mci-15,Kalvin Phillips,DM,CM,true,81,3,squad-mancity,Manchester City,Manchester City
+mci-16,Tijjani Reijnders,CM,AM,true,84,4,squad-mancity,Manchester City,Manchester City
+mci-17,Mateo Kovačić,CM,DM,true,81,4,squad-mancity,Manchester City,Manchester City
+mci-18,Bernardo Silva,AM,RW;CM,true,82,5,squad-mancity,Manchester City,Manchester City
+mci-19,Jérémy Doku,LW,RW,true,86,3,squad-mancity,Manchester City,Manchester City
+mci-20,Sávio,RW,LW,true,86,3,squad-mancity,Manchester City,Manchester City
+mci-21,Phil Foden,AM,RW,true,85,4,squad-mancity,Manchester City,Manchester City
+mci-22,Rayan Cherki,AM,RW,true,85,4,squad-mancity,Manchester City,Manchester City
+mci-23,Oscar Bobb,RW,AM,true,85,4,squad-mancity,Manchester City,Manchester City
+mci-24,Erling Haaland,ST,,true,84,2,squad-mancity,Manchester City,Manchester City
+mci-25,Omar Marmoush,ST,LW,true,85,3,squad-mancity,Manchester City,Manchester City
+
+rm-01,Thibaut Courtois,GK,,true,79,2,squad-realmadrid,Real Madrid,Real Madrid
+rm-02,Andriy Lunin,GK,,true,85,2,squad-realmadrid,Real Madrid,Real Madrid
+rm-03,Fran González,GK,,true,86,2,squad-realmadrid,Real Madrid,Real Madrid
+rm-04,Trent Alexander-Arnold,RB,WB;CM,true,84,5,squad-realmadrid,Real Madrid,Real Madrid
+rm-05,Dani Carvajal,RB,WB,true,79,3,squad-realmadrid,Real Madrid,Real Madrid
+rm-06,Éder Militão,CB,RB,true,84,3,squad-realmadrid,Real Madrid,Real Madrid
+rm-07,Antonio Rüdiger,CB,,true,81,3,squad-realmadrid,Real Madrid,Real Madrid
+rm-08,David Alaba,CB,LB,true,80,4,squad-realmadrid,Real Madrid,Real Madrid
+rm-09,Ferland Mendy,LB,WB,true,82,3,squad-realmadrid,Real Madrid,Real Madrid
+rm-10,Fran García,LB,WB,true,85,3,squad-realmadrid,Real Madrid,Real Madrid
+rm-11,Dean Huijsen,CB,,true,86,3,squad-realmadrid,Real Madrid,Real Madrid
+rm-12,Raúl Asencio,CB,,true,85,3,squad-realmadrid,Real Madrid,Real Madrid
+rm-13,Jude Bellingham,AM,CM,true,85,4,squad-realmadrid,Real Madrid,Real Madrid
+rm-14,Federico Valverde,CM,RW;DM,true,86,5,squad-realmadrid,Real Madrid,Real Madrid
+rm-15,Aurélien Tchouaméni,DM,CB,true,85,3,squad-realmadrid,Real Madrid,Real Madrid
+rm-16,Eduardo Camavinga,CM,DM;LB,true,85,5,squad-realmadrid,Real Madrid,Real Madrid
+rm-17,Arda Güler,AM,RW,true,86,4,squad-realmadrid,Real Madrid,Real Madrid
+rm-18,Dani Ceballos,CM,AM,true,82,4,squad-realmadrid,Real Madrid,Real Madrid
+rm-19,Luka Modrić,CM,AM,true,77,4,squad-realmadrid,Real Madrid,Real Madrid
+rm-20,Vinícius Júnior,LW,ST,true,86,3,squad-realmadrid,Real Madrid,Real Madrid
+rm-21,Rodrygo,RW,ST;LW,true,85,4,squad-realmadrid,Real Madrid,Real Madrid
+rm-22,Brahim Díaz,RW,AM,true,85,4,squad-realmadrid,Real Madrid,Real Madrid
+rm-23,Kylian Mbappé,ST,LW,true,85,3,squad-realmadrid,Real Madrid,Real Madrid
+rm-24,Endrick,ST,,true,88,2,squad-realmadrid,Real Madrid,Real Madrid
+rm-25,Gonzalo García,ST,,true,86,2,squad-realmadrid,Real Madrid,Real Madrid
